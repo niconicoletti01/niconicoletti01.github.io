@@ -143,3 +143,6 @@ body{background:var(--paper);color:var(--ink)}::selection{background:#eee;color:
 .footer p a{color:#fff;overflow-wrap:anywhere}
 @media(max-width:900px){.panel-visual{max-height:none}.panel-visual img{max-height:54svh}}
 @media(max-width:650px){.portfolio-home .hero{padding-block:56px}.panel-visual img{max-height:50svh}}
+
+/* Long technical titles, four SUPSI facts, readable full-width project sections. */
+#supsi .panel-copy h3{font-size:clamp(2rem,3.3vw,3.9rem);line-height:1.08;overflow-wrap:break-word}.case-intro h1{overflow-wrap:break-word}.fact-strip:has(>div:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}.case-section a{overflow-wrap:anywhere}@media(max-width:900px){.fact-strip:has(>div:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}#supsi .panel-copy h3{font-size:clamp(1.9rem,6.3vw,3rem)}}
