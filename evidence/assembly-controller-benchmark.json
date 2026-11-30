@@ -1,0 +1,87 @@
+{
+  "scope": "Archived Codex v2.1 CPU numerical fixtures; untrained actor; no physics episodes",
+  "seed": 20261130,
+  "torch": "2.10.0+cpu",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "threads": 1,
+  "cuda": false,
+  "source_sha256": {
+    "control.py": "de2bf2fc68d406fe8fbbae0afa4e0bb795dcdf241f2026fe514c4666cf8d0bed",
+    "ppo.py": "cdfd34513b0169656d1cf7d6b6d731d64a7253eb875249f59591debcb80ce6f4"
+  },
+  "timing": [
+    {
+      "batch": 1,
+      "controller": "nominal",
+      "calls": 1000,
+      "median_us": 99.3485,
+      "p95_us": 168.63645
+    },
+    {
+      "batch": 1,
+      "controller": "spiral",
+      "calls": 1000,
+      "median_us": 141.6175,
+      "p95_us": 245.14454999999998
+    },
+    {
+      "batch": 1,
+      "controller": "residual",
+      "calls": 1000,
+      "median_us": 247.9515,
+      "p95_us": 379.683
+    },
+    {
+      "batch": 256,
+      "controller": "nominal",
+      "calls": 1000,
+      "median_us": 131.141,
+      "p95_us": 233.18304999999995
+    },
+    {
+      "batch": 256,
+      "controller": "spiral",
+      "calls": 1000,
+      "median_us": 177.716,
+      "p95_us": 302.85699999999997
+    },
+    {
+      "batch": 256,
+      "controller": "residual",
+      "calls": 1000,
+      "median_us": 619.2275,
+      "p95_us": 836.8121
+    }
+  ],
+  "checks": [
+    {
+      "controller": "nominal",
+      "n": 8192,
+      "finite_and_bounded": 8192,
+      "latch_agreement": 8192,
+      "retreat_n": 5756,
+      "retreat_z_agreement": 5756,
+      "latch_n": 3316
+    },
+    {
+      "controller": "spiral",
+      "n": 8192,
+      "finite_and_bounded": 8192,
+      "latch_agreement": 8192,
+      "retreat_n": 5756,
+      "retreat_z_agreement": 5756,
+      "latch_n": 3316
+    },
+    {
+      "controller": "residual",
+      "n": 8192,
+      "finite_and_bounded": 8192,
+      "latch_agreement": 8192,
+      "retreat_n": 5756,
+      "retreat_z_agreement": 5756,
+      "latch_n": 3316
+    }
+  ],
+  "residual_bound_pass": 8192,
+  "residual_bound_n": 8192
+}
