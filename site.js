@@ -1,20 +1,21 @@
-const filters = document.querySelector('[data-filters]');
-if (filters) {
-  const cards = Array.from(document.querySelectorAll('[data-category]'));
-  const count = document.querySelector('[data-count]');
-  filters.hidden = false;
-  filters.addEventListener('click', event => {
-    const button = event.target.closest('button[data-filter]');
-    if (!button) return;
-    const selection = button.dataset.filter;
-    for (const option of filters.querySelectorAll('button')) {
-      option.setAttribute('aria-pressed', String(option === button));
+// Reveal each project as it enters the viewport. Content remains visible without JS.
+const cards = [...document.querySelectorAll('.project-card')];
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
     }
-    let visible = 0;
-    for (const card of cards) {
-      card.hidden = selection !== 'all' && !card.dataset.category.split(' ').includes(selection);
-      if (!card.hidden) visible++;
+  }, { threshold: 0.12 });
+  for (const card of cards) {
+    if (card.getBoundingClientRect().top >= window.innerHeight && location.hash !== '#' + card.id) {
+      card.classList.add('reveal-ready');
+      observer.observe(card);
     }
-    count.textContent = visible + (visible === 1 ? ' project' : ' projects');
+  }
+  window.addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.classList.contains('project-card')) target.classList.add('is-visible');
   });
 }
