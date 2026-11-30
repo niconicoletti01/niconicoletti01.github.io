@@ -146,3 +146,65 @@ body{background:var(--paper);color:var(--ink)}::selection{background:#eee;color:
 
 /* Long technical titles, four SUPSI facts, readable full-width project sections. */
 #supsi .panel-copy h3{font-size:clamp(2rem,3.3vw,3.9rem);line-height:1.08;overflow-wrap:break-word}.case-intro h1{overflow-wrap:break-word}.fact-strip:has(>div:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}.case-section a{overflow-wrap:anywhere}@media(max-width:900px){.fact-strip:has(>div:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}#supsi .panel-copy h3{font-size:clamp(1.9rem,6.3vw,3rem)}}
+
+/* Final editorial refinement: restrained motion, typography and project navigation. */
+:root{--portfolio-ease:cubic-bezier(.22,.61,.36,1)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.portfolio-home .hero h1{font-weight:600;letter-spacing:-.055em;line-height:1.04}
+.portfolio-home .hero .hero-copy{font-weight:400;letter-spacing:.025em;color:#d9d9dc;line-height:1.55}
+.portfolio-home .sequence-heading h2{font-size:.85rem;letter-spacing:.2em;font-weight:650}
+.panel-context{font-weight:600;letter-spacing:.12em;color:#b8b8bd;line-height:1.6}
+.panel-copy h3{font-weight:600;letter-spacing:-.045em;line-height:1.09;font-size:clamp(2.2rem,4vw,4.9rem);margin-bottom:26px;text-wrap:balance}
+#supsi .panel-copy h3{font-size:clamp(2rem,3.15vw,3.75rem);letter-spacing:-.035em;line-height:1.12}
+.panel-description{font-size:clamp(1rem,1.15vw,1.13rem);line-height:1.78;color:#dcdce0;max-width:65ch}
+.panel-description+.panel-description{margin-top:16px}
+.panel-tech{font-size:.79rem;line-height:1.65;letter-spacing:.015em;color:#b9b9be;margin-top:24px}
+.panel-action{font-weight:600;letter-spacing:.025em;transition:background .22s ease,color .22s ease}
+.panel-action span{transition:transform .28s var(--portfolio-ease)}
+.panel-action:hover span,.panel-action:focus-visible span{transform:translate(2px,-2px)}
+.case-intro h1{font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.case-section h2{font-weight:650;letter-spacing:-.035em;line-height:1.17;margin-bottom:16px}
+.case-deck{color:#d5d5d9;line-height:1.6}
+.case-section p{color:#dedee1;line-height:1.8}
+.case-section p+p{margin-top:17px}
+.fact-strip dt{font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.fact-strip dd{color:#c6c6cb}
+.panel-visual img{transform:scale(var(--visual-scale,1));transform-origin:50% 50%}
+.project-panel .motion-pending{opacity:.18;transform:translateY(22px);transition:opacity .85s var(--portfolio-ease),transform .85s var(--portfolio-ease)}
+.project-panel .motion-pending.motion-visible,.project-panel:focus-within .motion-pending{opacity:1;transform:none}
+.project-panel .panel-visual.motion-pending{transition-duration:1s}
+.portfolio-progress[hidden]{display:none!important}
+.portfolio-progress{position:fixed;right:13px;top:50%;transform:translateY(-50%);z-index:20;color:#fff}
+.progress-toggle{display:none}
+.progress-links{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.progress-count{font:500 .68rem/1.3 var(--mono);letter-spacing:.03em;color:#d8d8dc;white-space:nowrap;font-variant-numeric:tabular-nums}
+.progress-links ol{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.progress-links a{position:relative;display:flex;align-items:center;justify-content:flex-end;min-width:30px;min-height:28px;padding:0 6px;text-decoration:none}
+.progress-dot{display:block;width:8px;height:8px;border:1px solid #96969d;border-radius:50%;background:#151516;transition:background .2s ease,border .2s ease,transform .25s var(--portfolio-ease)}
+.progress-links a[aria-current="location"] .progress-dot{background:#fff;border-color:#fff;transform:scale(1.25)}
+.progress-label{position:absolute;right:31px;top:50%;transform:translate(4px,-50%);opacity:0;pointer-events:none;white-space:nowrap;padding:6px 10px;background:#1a1a1c;border:1px solid #414145;color:#fff;font-size:.75rem;line-height:1.3;transition:opacity .18s ease,transform .18s ease}
+.progress-links a:hover .progress-label,.progress-links a:focus-visible .progress-label{opacity:1;transform:translate(0,-50%)}
+.portfolio-progress a:focus-visible,.portfolio-progress button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(min-width:901px){.project-panel{padding-right:max(66px,5.5vw)}}
+@media(max-width:900px){
+ .panel-copy h3{font-size:clamp(2rem,6.6vw,4rem)}
+ #supsi .panel-copy h3{font-size:clamp(1.9rem,5.7vw,3.2rem)}
+ .portfolio-progress{top:auto;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:none;max-width:calc(100% - 28px)}
+ .progress-toggle{display:flex;align-items:center;gap:11px;min-height:44px;padding:8px 13px;background:#161618f5;border:1px solid #4b4b50;border-radius:30px;box-shadow:0 5px 20px #0006;cursor:pointer;color:#fff}
+ .progress-index{font:500 .71rem/1.4 var(--mono);color:#c8c8cd;white-space:nowrap}
+ .progress-current{font-size:.79rem;font-weight:600;white-space:nowrap}
+ .progress-chevron{width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(-45deg) translateY(2px);transition:transform .2s ease;margin-left:2px}
+ .progress-toggle[aria-expanded=true] .progress-chevron{transform:rotate(135deg) translateY(2px)}
+ .progress-links{display:none;position:absolute;right:0;bottom:calc(100% + 9px);background:#151517;border:1px solid #4b4b50;border-radius:12px;padding:8px;width:min(240px,calc(100vw - 28px));max-height: min(60vh,450px);overflow-y:auto;box-shadow:0 8px 30px #0008}
+ .portfolio-progress.is-open .progress-links{display:block}
+ .progress-count{display:none}
+ .progress-links ol{display:block}
+ .progress-links a{min-height:42px;padding:6px 11px;justify-content:space-between;gap:12px;border-radius:5px}
+ .progress-links a[aria-current="location"]{background:#303033}
+ .progress-label{position:static;opacity:1;transform:none;pointer-events:auto;background:none;border:0;padding:0;font-size:.85rem;white-space:normal}
+ .progress-links a:hover .progress-label,.progress-links a:focus-visible .progress-label{transform:none}
+ .portfolio-home .project-panel{scroll-margin-top:12px}
+ .portfolio-home .panel-description{line-height:1.72}
+}
+@media(max-width:650px){.portfolio-home .hero h1{font-size:clamp(2.65rem,10.5vw,4.8rem)}.portfolio-home .hero .hero-copy{font-size:1.02rem}.panel-copy h3{margin-bottom:19px}.case-section h2{font-size:clamp(1.65rem,6vw,2.4rem)}.case-section p{line-height:1.72}}
+@media(prefers-reduced-motion:reduce){.project-panel .motion-pending{opacity:1;transform:none}.panel-visual img{transform:none}.progress-dot{transition:none}}
