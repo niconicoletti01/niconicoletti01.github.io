@@ -132,3 +132,14 @@ body{background:var(--paper);color:var(--ink)}::selection{background:#eee;color:
 @media(max-width:900px){.project-panel{min-height:auto;padding:62px 7vw 70px}.panel-inner{grid-template-columns:1fr;gap:25px}.panel-visual{grid-row:1;max-height:54svh}.panel-visual img,#eth .panel-visual img{max-height:54svh;width:auto;max-width:100%}.panel-copy{max-width:760px}.panel-copy h3{font-size:clamp(2rem,7vw,4rem)}}
 @media(max-width:650px){.portfolio-home .hero{min-height:calc(72svh - 64px);padding:56px 0 100px}.portfolio-home .hero h1{font-size:clamp(2.75rem,11vw,5rem)}.project-panel{padding:44px 18px 55px}.panel-context{font-size:.71rem;margin-bottom:11px}.panel-copy h3{margin-bottom:16px}.panel-description{line-height:1.65}.panel-visual{max-height:50svh}.panel-visual img,#eth .panel-visual img{max-height:50svh}.panel-action{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){.panel-ready .panel-copy,.panel-ready .panel-visual{opacity:1;transform:none;transition:none}}
+
+/* CV-aligned profile and expanded project descriptions. */
+.portfolio-home .hero{padding-block:70px;gap:18px}
+.panel-visual{max-height:none;overflow:visible}
+.panel-visual img{max-height:70svh}
+.reference-credit{font-size:.77rem;line-height:1.45;color:#d0d0d0;margin-top:12px;text-align:center;width:100%;max-width:62ch}
+.reference-credit a{color:inherit}
+.profile-detail dd{overflow-wrap:anywhere;line-height:1.65}
+.footer p a{color:#fff;overflow-wrap:anywhere}
+@media(max-width:900px){.panel-visual{max-height:none}.panel-visual img{max-height:54svh}}
+@media(max-width:650px){.portfolio-home .hero{padding-block:56px}.panel-visual img{max-height:50svh}}
