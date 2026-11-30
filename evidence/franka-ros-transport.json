@@ -1,0 +1,13 @@
+{
+  "result": "pass",
+  "source": "explicit transport fixtures, no simulator",
+  "rmw": "rmw_cyclonedds_cpp",
+  "topics": [
+    "relative_position",
+    "force",
+    "diagnostics"
+  ],
+  "matched_control_steps": 150,
+  "first_stamp_ns": 66666667,
+  "last_stamp_ns": 10000000000
+}

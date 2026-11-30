@@ -1,17 +1,23 @@
-# Engineering portfolio — Nicolò Nicoletti
+# Nicolò Nicoletti · Engineering portfolio
 
-Public portfolio: https://niconicoletti01.github.io/
+The live portfolio is served by [GitHub Pages](https://niconicoletti01.github.io/). This repository contains a static English-language site with nine engineering case studies, original workstation photographs, CAD and simulation outputs, and figures based on reported measurements.
 
-A responsive static engineering portfolio covering robotics, physical AI, mechanical design, embedded systems and numerical engineering. Published from the main branch via GitHub Pages; no external build or paid service required.
+## Project index
 
-## Featured case studies
-- [AI Adaptive Robotic Assembly](projects/ai-adaptive-assembly.html): software verification, OpenUSD metrology, CUDA and ROS 2 checks, executed CPU command-path benchmark, and planned Isaac Sim / Lab physical validation.
-- [Collaborative Robotics & Laser Engraving](projects/supsi-robotic-laser.html): SUPSI experimental demonstrator, CAD and physical integration.
-- [Precision Robotic Assembly](projects/eth-precision-assembly.html): independent ETH Zürich technical assessment (not employment).
-- Additional projects: ABB RobotStudio deburring, STM32 greenhouse, Abaqus, STAR-CCM+, MATLAB and manufacturing methods.
+- [Robotic laser marking](projects/supsi-robotic-laser.html) — physical SUPSI thesis demonstrator, contact-based card pickup and a preliminary marking trial.
+- [Adaptive robotic assembly](projects/ai-adaptive-assembly.html) — measured OpenUSD geometry, bounded residual PPO, CPU and CUDA software checks, and ROS 2 transport. Native PhysX insertion trials are pending.
+- [ABB deburring cell](projects/abb-deburring.html) — RobotStudio team project covering tool changes, virtual I/O, cycle timing and drive energy.
+- [Dual-arm precision assembly](projects/eth-precision-assembly.html) — independent design assessment, fixture datums, offline motion checks and inspection planning.
+- [STM32 greenhouse](projects/stm32-greenhouse.html) — physical sensors, relay control, BLE and mobile integration.
+- [Suspension rocker](projects/abaqus-suspension-rocker.html) — static finite-element modelling and topology optimisation.
+- [Urban wind loads](projects/urban-wind-cfd.html) — four STAR-CCM+ flow directions and their resulting forces and centres of pressure.
+- [Robot motion and tracking](projects/matlab-robot-motion.html) — MATLAB joint-space planning and differential-drive tracking.
+- [Production and material flow](projects/production-material-flow.html) — academic methods study of stock issue rules and ERP/MRP.
 
-## Evidence and scope
-Existing photographs, CAD and simulation screenshots remain in assets/. New Physical AI SVGs are labelled conceptual or derived from measured values. The recorded CPU benchmark JSON is in evidence/. The numerical benchmark used archived v2.1 untrained weights; no Isaac Sim insertion run, simulation-trained policy or real robot validation is claimed. Original confidential assessment material is not published.
+## Maintain the site
 
-## Maintenance
-Keep project roles, original images, measurable results and unverified targets distinct. Review public permissions before publishing proprietary source reports, third-party material or lab photographs.
+Edit the HTML directly. The homepage and all project pages use the shared site.css stylesheet. The small site.js script filters the project index. The homepage still lists every project with JavaScript disabled. All images and fonts are served by the same origin. Font licences are in assets/fonts.
+
+The public evidence directory contains numerical data referenced by the Franka case. Case-study captions identify original photographs, numerical results and explanatory drawings. Preserve the distinctions between individual work, team work, physical trials, simulations and specified targets.
+
+To preview locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open http://127.0.0.1:8000/. GitHub Pages serves the root of the main branch.
