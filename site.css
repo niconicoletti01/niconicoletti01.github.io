@@ -99,3 +99,36 @@ body{background:var(--paper);color:var(--ink)}::selection{background:#eee;color:
 @media(min-width:1600px){.hero h1{font-size:8.5rem}}
 @media(max-width:650px){.shell{width:calc(100% - 36px)}.hero{min-height:calc(90svh - 64px);padding:56px 0 110px;gap:16px}.hero h1{font-size:clamp(2.7rem,11vw,5.1rem)}.hero .hero-copy{font-size:1.03rem}.navbar{min-height:64px}.brand .brand-name{display:inline}.brand{font-size:.83rem}.navlinks{gap:12px}.navlinks a{font-size:.78rem}.project-card{min-height:0;padding:34px 0 44px}.card-media,.card-media.contain{aspect-ratio:4/3;min-height:0;max-height:56svh}.project-copy{padding-top:17px}.about-grid{grid-template-columns:1fr;gap:24px}.profile-detail{grid-column:auto;border-top:1px solid #333;border-left:0;padding:16px 0 0}.work{padding-top:30px}}
 @media(prefers-reduced-motion:reduce){.project-card.reveal-ready{opacity:1;transform:none;transition:none}}
+
+/* Full-width project sequence. One project per section, no cards or category filters. */
+.portfolio-home{background:#0b0b0c;color:#fff}
+.portfolio-home .mast{background:#0b0b0c;border-bottom:1px solid #252525}
+.portfolio-home .hero{min-height:calc(78svh - 70px);gap:18px;padding:70px 0 100px}
+.portfolio-home .hero h1{font-size:clamp(3rem,8vw,8rem);font-weight:550;letter-spacing:-.06em}
+.portfolio-home .hero .hero-copy{font-size:clamp(1.05rem,2.1vw,1.7rem);font-weight:400}
+.portfolio-home .scroll-cue{bottom:30px}
+.sequence-heading{padding:24px 0 17px;border-bottom:1px solid #383838}
+.sequence-heading h2{font-size:.85rem;letter-spacing:.19em;text-transform:uppercase;font-weight:600;color:#f4f4f4}
+.project-sequence{width:100%;margin:0;padding:0}
+.project-panel{min-height:100svh;display:flex;align-items:center;border-bottom:1px solid #292929;overflow:hidden;padding:clamp(55px,7vw,115px) clamp(20px,5.5vw,110px);background:#0b0b0c}
+.project-panel:nth-of-type(even){background:#111112}
+.panel-inner{display:grid;grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr);gap:clamp(32px,5vw,92px);align-items:center;width:100%;max-width:1640px;margin:auto}
+.panel-copy{min-width:0;max-width:660px}
+.panel-context{font:500 .78rem/1.5 var(--body);letter-spacing:.13em;text-transform:uppercase;color:#bdbdbd;margin-bottom:16px}
+.panel-copy h3{font:550 clamp(2.2rem,4.4vw,5.3rem)/1.02 var(--body);letter-spacing:-.055em;color:white;margin:0 0 22px}
+.panel-description{font-size:clamp(1rem,1.14vw,1.15rem);line-height:1.75;color:#e0e0e0;max-width:66ch}
+.panel-description+.panel-description{margin-top:12px}
+.panel-tech{font-size:.81rem;line-height:1.55;color:#bcbcbc;margin:20px 0 0}
+.panel-action{display:inline-flex;align-items:center;gap:14px;border:1px solid #e3e3e3;padding:11px 20px;margin-top:25px;text-decoration:none;font-size:.92rem;font-weight:550;transition:background .25s,color .25s;color:#fff}
+.panel-action:hover{background:#fff;color:#111}
+.panel-visual{margin:0;min-width:0;display:grid;place-items:center;max-height:76svh;overflow:hidden}
+.panel-visual img{width:100%;height:auto;max-height:76svh;object-fit:contain;display:block}
+#eth .panel-visual img{width:min(100%,760px);max-height:76svh;object-fit:contain}
+.panel-ready .panel-copy,.panel-ready .panel-visual{opacity:.13;transform:translateY(40px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.25,1)}
+.panel-ready .panel-visual{transition-delay:.12s}
+.panel-ready.panel-visible .panel-copy,.panel-ready.panel-visible .panel-visual,.panel-ready:focus-within .panel-copy,.panel-ready:focus-within .panel-visual{opacity:1;transform:none}
+.portfolio-home .about{background:#141415}
+.case-section p{line-height:1.75}.case-section p+p{margin-top:15px}.case-section{margin-bottom:clamp(45px,5vw,75px)}
+@media(max-width:900px){.project-panel{min-height:auto;padding:62px 7vw 70px}.panel-inner{grid-template-columns:1fr;gap:25px}.panel-visual{grid-row:1;max-height:54svh}.panel-visual img,#eth .panel-visual img{max-height:54svh;width:auto;max-width:100%}.panel-copy{max-width:760px}.panel-copy h3{font-size:clamp(2rem,7vw,4rem)}}
+@media(max-width:650px){.portfolio-home .hero{min-height:calc(72svh - 64px);padding:56px 0 100px}.portfolio-home .hero h1{font-size:clamp(2.75rem,11vw,5rem)}.project-panel{padding:44px 18px 55px}.panel-context{font-size:.71rem;margin-bottom:11px}.panel-copy h3{margin-bottom:16px}.panel-description{line-height:1.65}.panel-visual{max-height:50svh}.panel-visual img,#eth .panel-visual img{max-height:50svh}.panel-action{margin-top:20px}}
+@media(prefers-reduced-motion:reduce){.panel-ready .panel-copy,.panel-ready .panel-visual{opacity:1;transform:none;transition:none}}
