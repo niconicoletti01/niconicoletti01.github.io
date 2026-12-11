@@ -1,0 +1,6 @@
+controller,frozen_or_original_kWh,retrained_kWh
+Tuned fixed,0.8799,
+MPC,0.859,
+PPO 11,0.9102,1.0654
+PPO 22,0.8643,0.8643
+PPO 33,0.9312,0.963
