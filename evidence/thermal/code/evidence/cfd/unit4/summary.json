@@ -1,0 +1,9 @@
+{
+  "case": "unit4",
+  "cells": 98304,
+  "flow_Lmin": 0.03611905997978874,
+  "peak_heater_C": 60.05730719250005,
+  "dp_Pa": 988.6649280999991,
+  "max_wet_interface_C": 59.69116132645871,
+  "numerical_checks_pass": true
+}
