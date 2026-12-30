@@ -1,11 +1,12 @@
 # Nicolò Nicoletti · Engineering portfolio
 
-The live portfolio is served by [GitHub Pages](https://niconicoletti01.github.io/). This repository contains a static English-language site with nine engineering case studies, original workstation photographs, CAD and simulation outputs, and figures based on reported measurements.
+The live portfolio is served by [GitHub Pages](https://niconicoletti01.github.io/). This repository contains a static English-language site with ten engineering case studies, one interdisciplinary review, original workstation photographs, CAD and simulation outputs, and figures based on reported measurements.
 
 ## Project index
 
 - [Robotic laser marking](projects/supsi-robotic-laser.html) — physical SUPSI thesis demonstrator, contact-based card pickup and a preliminary marking trial.
 - [Adaptive robotic assembly](projects/ai-adaptive-assembly.html) — measured OpenUSD geometry, bounded residual PPO, CPU and CUDA software checks, and ROS 2 transport. Native PhysX insertion trials are pending.
+- [Beyond Biological Mortality](projects/beyond-biological-mortality.html) — a critical review of personal simulation, neural interfaces and humanoid robotics. [Read the review (PDF)](research/Beyond_Biological_Mortality.pdf).
 - [ABB deburring cell](projects/abb-deburring.html) — RobotStudio team project covering tool changes, virtual I/O, cycle timing and drive energy.
 - [Dual-arm precision assembly](projects/eth-precision-assembly.html) — independent design assessment, fixture datums, offline motion checks and inspection planning.
 - [STM32 greenhouse](projects/stm32-greenhouse.html) — physical sensors, relay control, BLE and mobile integration.
