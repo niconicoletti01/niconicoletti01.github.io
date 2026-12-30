@@ -2,78 +2,42 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010">
 <title>Beyond Biological Mortality | Nicolò Nicoletti</title>
-<meta name="description" content="Can a digital replica predict what a person would do in a new situation? A review of 163 sources on personal simulation, neural interfaces and humanoid robots."><link rel="canonical" href="https://niconicoletti01.github.io/projects/beyond-biological-mortality.html">
+<meta name="description" content="A critical review of 163 sources on neural speech decoding, individual behavioural prediction, robot learning and the limits of personal simulation."><link rel="canonical" href="https://niconicoletti01.github.io/projects/beyond-biological-mortality.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Beyond Biological Mortality | Nicolò Nicoletti">
-<meta property="og:description" content="Can a digital replica predict what a person would do in a new situation? A review of 163 sources on personal simulation, neural interfaces and humanoid robots."><meta property="og:url" content="https://niconicoletti01.github.io/projects/beyond-biological-mortality.html">
-<meta property="og:image" content="https://niconicoletti01.github.io/assets/work/beyond-biological-mortality.webp"><meta property="og:image:alt" content="Illustration of a human profile made of points facing a humanoid robot."><meta property="og:site_name" content="Nicolò Nicoletti">
+<meta property="og:description" content="A critical review of 163 sources on neural speech decoding, individual behavioural prediction, robot learning and the limits of personal simulation."><meta property="og:url" content="https://niconicoletti01.github.io/projects/beyond-biological-mortality.html">
+<meta property="og:site_name" content="Nicolò Nicoletti">
 <link rel="icon" href="../assets/work/mark.png"><link rel="preload" href="../assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../site.css">
 <style>
-.review-intro{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,82px);align-items:center;padding:clamp(24px,4vw,70px) 0;border-bottom:1px solid var(--line)}
-.review-intro h1{font-size:clamp(2.5rem,5.25vw,5.55rem);text-wrap:balance}
-.review-intro .case-meta{margin-bottom:0}
-.review-intro .case-cover img{height:auto;max-height:none}
-.survey-results{margin:1.75rem 0;padding:1.35rem 0;border-block:1px solid var(--line);font-size:.98rem}
-.survey-results figcaption{font-size:1rem;font-weight:600;color:var(--ink);letter-spacing:normal;text-transform:none}
-.survey-results dl{display:grid;gap:1em;margin:1.25rem 0 0}
-.score-row{display:grid;grid-template-columns:minmax(0,14em) 1fr;gap:1rem;align-items:center}
-.score-row dd{margin:0;display:grid;grid-template-columns:1fr 4ch;gap:1em;align-items:center;font-variant-numeric:tabular-nums;text-align:right;padding-right:1ch}
-.score-track{display:block;background:#323236;height:.58rem}
-.score-track span{display:block;height:100%;background:#90bad5}
-.score-row:last-child .score-track span{background:#e2c7a6}
-@media(max-width:850px){.review-intro{grid-template-columns:minmax(0,1fr)}.review-intro h1{font-size:clamp(2.35rem,8vw,4rem)}.score-row{grid-template-columns:1fr;gap:.12rem}}
+.review-summary{max-width:1120px;padding-bottom:clamp(28px,4vw,48px)}
+.review-summary .case-deck{max-width:78ch;font-size:clamp(1.05rem,1.35vw,1.22rem)}
+.review-summary .case-meta{margin:16px 0 0}
+.review-data{max-width:1120px;margin-bottom:clamp(28px,4vw,52px)}
+.review-row{display:grid;grid-template-columns:clamp(218px,22vw,300px) minmax(0,1fr);gap:clamp(24px,4vw,60px);padding:clamp(22px,2.4vw,34px) 0;border-top:1px solid var(--line);align-items:start}
+.review-row h2{font:600 clamp(1.12rem,1.55vw,1.38rem)/1.35 var(--body);letter-spacing:-.02em}
+.review-row h2 a{display:inline-block;text-decoration:none}
+.review-row h2 span{display:block;margin-top:8px;font:500 .81rem/1.5 var(--mono);letter-spacing:0;color:#c4c4c9;text-decoration:underline;text-underline-offset:.2em}
+.review-row h2 a:hover span{color:white}
+.review-row p{font-size:clamp(1rem,1.16vw,1.12rem);line-height:1.65;color:#dedee1;font-variant-numeric:tabular-nums}
+@media(max-width:740px){.review-row{grid-template-columns:minmax(0,1fr);gap:10px}.review-row h2 a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px}.review-row h2 span{margin:0}}
 </style></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a><header class="mast">
 <nav class="shell navbar" aria-label="Primary"><a class="brand" href="../" aria-label="Nicolò Nicoletti, home"><span class="monogram" aria-hidden="true">NN</span><span class="brand-name">Nicolò Nicoletti</span></a>
 <div class="navlinks"><a href="../#projects">Work</a><a href="../#about">About</a><a href="#contact">Contact</a></div></nav></header><main id="main" class="shell">
-<div class="case-intro review-intro">
-<div><a class="back" href="../#beyond-biological-mortality">Back to portfolio</a>
+<div class="case-intro review-summary">
+<a class="back" href="../#beyond-biological-mortality">Back to portfolio</a>
 <p class="kicker">Critical narrative review</p>
 <h1>Beyond Biological Mortality</h1>
-<p class="case-deck">What would it take for a digital replica to make the same decisions as the person it represents? And how could we test that after the person dies?</p>
+<p class="case-deck">This review assesses how accurately AI models predict individual choices from personal records and how robots reproduce learned preferences. It distinguishes neural decoding of a user’s intended action from autonomous prediction of that action.</p>
 <p class="case-meta">Nicolò Nicoletti · 43 pages · 163 references</p>
-<a class="panel-action" href="../research/Beyond_Biological_Mortality.pdf" target="_blank" rel="noopener">Read the full review (PDF) <span aria-hidden="true">↗</span></a></div>
-<figure class="case-cover"><img src="../assets/work/beyond-biological-mortality.webp" alt="Illustration of a human profile made of points facing a humanoid robot." width="1536" height="1024" fetchpriority="high" decoding="async"></figure>
+<a class="panel-action" id="paper" href="../research/Beyond_Biological_Mortality.pdf" target="_blank" rel="noopener">Read the full review (PDF) <span aria-hidden="true">↗</span></a>
 </div>
-<div class="case-shell">
-<aside class="case-aside"><nav aria-label="Review sections"><p class="micro">In this review</p>
-<ul><li><a href="#intention">Who chose the words?</a></li><li><a href="#prediction">Predicting choices</a></li><li><a href="#robotics">Robot learning</a></li><li><a href="#continuity">Personal continuity</a></li><li><a href="#paper">Full text</a></li></ul></nav></aside>
-<div class="case-body">
-<section class="case-section" id="intention">
-<h2>Who chose the words?</h2>
-<p>Imagine hearing a familiar voice answer a question. You might be listening to a recording, to someone using a neural speech interface, or to a model composing a new reply from years of correspondence. The voice alone cannot tell you who chose the words.</p>
-<p>In one study reviewed here, a participant with amyotrophic lateral sclerosis used an implanted speech interface at home for more than 3,800 hours. He supplied the intended messages and could correct the output. A simulation trained on his past conversations would face a different task. It would have to infer what he wanted to say.</p>
-<a class="download" href="../research/Beyond_Biological_Mortality.pdf#page=6" target="_blank" rel="noopener">Communication studies, Table 1 · p. 6 <span aria-hidden="true">↗</span></a>
-</section>
-<section class="case-section" id="prediction">
-<h2>How much does a personal history help?</h2>
-<p>Park and colleagues interviewed 1,052 adults in the United States. They then tested whether models could predict how each person answered 150 questions from the General Social Survey. The researchers withheld the answer to each question being predicted.</p>
-<figure class="survey-results"><figcaption>Agreement with the original survey answers</figcaption><dl>
-<div class="score-row"><dt>Demographics alone</dt><dd><span aria-hidden="true" class="score-track"><span style="width:60.4%"></span></span>60.4%</dd></div>
-<div class="score-row"><dt>Interviews and survey data</dt><dd><span aria-hidden="true" class="score-track"><span style="width:72.8%"></span></span>72.8%</dd></div>
-<div class="score-row"><dt>People answering again</dt><dd><span aria-hidden="true" class="score-track"><span style="width:79.5%"></span></span>79.5%</dd></div>
-</dl></figure>
-<p>Adding interview and survey data improved agreement by 12.4 percentage points over demographics alone. Participants also changed some of their answers when they repeated the survey two weeks later. That comparison gives the model score context. It cannot tell us what fraction of someone’s identity a model has captured.</p>
-<a class="download" href="../research/Beyond_Biological_Mortality.pdf#page=11" target="_blank" rel="noopener">Park et al., selected results from Figure 2 · p. 11 <span aria-hidden="true">↗</span></a>
-</section>
-<section class="case-section" id="robotics">
-<h2>Where would you put the fork?</h2>
-<p>In a simulated table-setting task, Kapelyukh and Johns hid one object from a person’s arrangement. Their model, NeatNet, had to predict where that person had placed it. The experiment tested whether the model could learn a spatial preference before a robot ever had to grasp the object.</p>
-<p>Using the group’s average position put the fork 15.06 cm from its target on average. Personalization brought the error down to 1.18 cm. For the plate, the error rose from 1.64 to 1.96 cm. The average improvement across objects concealed a case where personalization made the prediction worse.</p>
-<a class="download" href="../research/Beyond_Biological_Mortality.pdf#page=18" target="_blank" rel="noopener">NeatNet placement errors, Table 4 · p. 18 <span aria-hidden="true">↗</span></a>
-</section>
-<section class="case-section" id="continuity">
-<h2>What can we test after death?</h2>
-<p>Researchers can set aside letters, recordings and decisions, then ask a model to predict what those records contain. A genuinely new event leaves no answer from the deceased person against which to check the prediction.</p>
-<p>A replica may preserve a voice, a gesture or a preference. Even a close match leaves open whether the person’s subjective experience continues. The review also examines who can authorize new messages in someone’s name and how recipients can distinguish them from archived statements.</p>
-<a class="download" href="../research/Beyond_Biological_Mortality.pdf#page=25" target="_blank" rel="noopener">Personal continuity, consent and responsibility · p. 25 <span aria-hidden="true">↗</span></a>
-</section>
-<section class="case-section" id="paper">
-<h2>Full text</h2>
-<p><cite>Personal Simulation with Artificial Intelligence, Neural Interfaces and Humanoid Robots</cite> brings these studies together with research on autobiographical memory, handwriting, facial movement and preventive medicine. Two appendices examine cognitive assistance through neural implants and the evidence for interventions in healthy ageing.</p>
-<a class="panel-action" href="../research/Beyond_Biological_Mortality.pdf" target="_blank" rel="noopener">Open the 43-page PDF <span aria-hidden="true">↗</span></a>
-</section>
-</div></div>
+<div class="review-data">
+<section class="review-row" id="intention"><h2><a href="../research/Beyond_Biological_Mortality.pdf#page=6" target="_blank" rel="noopener">Neural speech decoding<span>PDF · p. 6</span></a></h2><p>A participant with an implanted speech interface produced 183,060 sentences in over 3,800 hours of home use. He rated 53.3% of sentences as fully correct and corrected a further 12.9%. The participant supplied the intended message.</p></section>
+<section class="review-row" id="prediction"><h2><a href="../research/Beyond_Biological_Mortality.pdf#page=11" target="_blank" rel="noopener">Behavioural prediction<span>PDF · p. 11</span></a></h2><p>Across 1,052 participants and 150 survey items, models using interview and survey data matched 72.8% of individual answers, compared with 60.4% using demographics alone. Participants matched 79.5% of their own answers two weeks later.</p></section>
+<section class="review-row" id="robotics"><h2><a href="../research/Beyond_Biological_Mortality.pdf#page=18" target="_blank" rel="noopener">Robot learning<span>PDF · p. 18</span></a></h2><p>In simulated table settings, NeatNet predicted object positions for eight users excluded from training. Personalization reduced mean absolute position error from 10.40 cm for the group baseline to 2.58 cm. For the plate alone, error rose from 1.64 to 1.96 cm.</p></section>
+<section class="review-row" id="continuity"><h2><a href="../research/Beyond_Biological_Mortality.pdf#page=29" target="_blank" rel="noopener">Validation limits<span>PDF · p. 29</span></a></h2><p>After death, researchers can test a model against recorded choices withheld from training. A genuinely new event leaves no observable response from the individual. Behavioural agreement alone cannot establish continuity of consciousness.</p></section>
+</div>
 <div class="next-case"><a href="../#projects">All projects</a><a href="abb-deburring.html">Next · Industrial robotic deburring</a></div></main><footer class="footer" id="contact"><div class="shell"><div class="footer-top"><div><h2>Get in touch.</h2><p>Open to engineering opportunities and technical collaborations.</p><p><a href="mailto:niconicoletti01@gmail.com">niconicoletti01@gmail.com</a></p></div>
 <div class="foot-links"><a href="https://www.linkedin.com/in/nicol%C3%B2-nicoletti-713707303/">LinkedIn</a><a href="https://github.com/niconicoletti01">GitHub</a></div></div>
 <div class="footer-low"><span>© 2026 Nicolò Nicoletti</span><a href="#top">Back to top</a></div></div></footer></body></html>
